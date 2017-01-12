@@ -53,7 +53,7 @@ If you have created the same domain, same file name, you can copy paste the exac
 
 Find complete code at `MainActivity.java` in the `<> Code` section of this Wiki. Click Here: MainActivity.java.
 
-* [MainActivity.java (Full Code | Copy in your MainActivity.java)](#)
+* [MainActivity.java (Full Code | Copy in your MainActivity.java)](https://github.com/tanishqsh/SpotTheColor/blob/master/MainActivity.java)
 
 This is what it will look like:
 ![Final MainActivity.java Code](https://s29.postimg.org/58glhkkif/Screen_Shot_2017_01_12_at_9_51_07_PM.png)
@@ -68,7 +68,7 @@ Explained in comments.
 
 This is the layout of your MainActivity.class. Find the complete Code at activity_main.xml. **Copy & Paste the entire code in your activity_main.xml**.
 
-* [activity_main.xml (Full Code | Copy in your activity_main.xml)](#)
+* [activity_main.xml (Full Code | Copy in your activity_main.xml)](https://github.com/tanishqsh/SpotTheColor/blob/master/activity_main.xml)
 
 
 This is how your final layout will look like.
@@ -89,8 +89,8 @@ Create a new **Empty Activity** with name: `GameActivity` and layout file as: `a
 Enter the same values and **Click Next**.
 
 Find the code for both of them here:
-* 1. [GameActivity.java](#). 
-* 2. [activity_game.xml](#)
+* 1. [GameActivity.java](https://github.com/tanishqsh/SpotTheColor/blob/master/GameActivity.java). 
+* 2. [activity_game.xml](https://github.com/tanishqsh/SpotTheColor/blob/master/activity_game.xml)
 
 **Copy the code from these two files exactly in your Android Studio.**
 
@@ -104,4 +104,7 @@ Find the code for both of them here:
 
 Game Screen at Run time:
 
+[![16106804_10209242019266729_2121512402_o.png](https://s27.postimg.org/49g2efmoj/16106804_10209242019266729_2121512402_o.png)](https://postimg.org/image/uhr73t6rz/)
+
+Try and understand the code completely.
 
