@@ -53,7 +53,7 @@ If you have created the same domain, same file name, you can copy paste the exac
 
 Find complete code at `MainActivity.java` in the `<> Code` section of this Wiki. Click Here: MainActivity.java.
 
-
+* [MainActivity.java (Full Code | Copy in your MainActivity.java)](#)
 
 This is what it will look like:
 ![Final MainActivity.java Code](https://s29.postimg.org/58glhkkif/Screen_Shot_2017_01_12_at_9_51_07_PM.png)
@@ -61,5 +61,47 @@ This is what it will look like:
 ### Explanation of the code
 
 Explained in comments.
+
+## activity_main.xml Layout file
+
+![MAINXML](https://s23.postimg.org/ruucyz97v/Screen_Shot_2017_01_12_at_10_07_26_PM.png)
+
+This is the layout of your MainActivity.class. Find the complete Code at activity_main.xml. **Copy & Paste the entire code in your activity_main.xml**.
+
+* [activity_main.xml (Full Code | Copy in your activity_main.xml)](#)
+
+
+This is how your final layout will look like.
+
+![Your Final Layout](https://s27.postimg.org/dknd9t61v/11.png)
+
+### Explanation of Activity & layout
+
+Explained in comments of Java file
+
+## Create a new activity GameActivity
+
+Create a new **Empty Activity** with name: `GameActivity` and layout file as: `activity_game.xml`
+
+![New Activity Create](https://s29.postimg.org/q3jrn8m2f/Screen_Shot_2017_01_12_at_10_14_24_PM.png)
+![Enter the same values](https://s29.postimg.org/y7rvrz8hj/Screen_Shot_2017_01_12_at_10_14_58_PM.png)
+
+Enter the same values and **Click Next**.
+
+Find the code for both of them here:
+* 1. [GameActivity.java](#). 
+* 2. [activity_game.xml](#)
+
+**Copy the code from these two files exactly in your Android Studio.**
+
+
+**Final Layout Look Of Game Activity**
+[![14.png](https://s27.postimg.org/48wpz444j/image.png)](https://postimg.org/image/p5sy3s25b/)
+
+## You are ready to run your app. 
+
+**Make sure you switch on the developer mode in your phone, connect it with your laptop with USB and switch on USB debugging in developer settings of your phone.**
+
+Game Screen at Run time:
 
 
